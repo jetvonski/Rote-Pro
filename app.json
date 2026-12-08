@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Rote Pro",
+    "slug": "rote-pro",
+    "scheme": "rotepro",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.CHANGEME.rotepro"
+    },
+    "android": {
+      "package": "com.CHANGEME.rotepro",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Rote Pro uses the microphone to record you reading procedures and limitations, and for on-device dictation. Recordings stay on this device.",
+          "enableBackgroundPlayback": true
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Rote Pro uses the microphone to record you reading procedures and limitations, and for on-device dictation. Recordings stay on this device.",
+          "speechRecognitionPermission": "Rote Pro converts your speech to text on this device so you can enter procedure steps hands-free."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
